@@ -1,0 +1,150 @@
+{
+  "extName": {
+    "message": "Cyber Qalqon",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Aggressive adware, ad, and tracker blocker for Chrome & Firefox",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "Cyber Qalqon",
+    "description": "Popup header title"
+  },
+  "popupSubtitle": {
+    "message": "Advanced Protection",
+    "description": "Popup subtitle"
+  },
+  "statusEnabled": {
+    "message": "Protection Active",
+    "description": "Protection enabled state"
+  },
+  "statusDisabled": {
+    "message": "Protection Off",
+    "description": "Protection disabled state"
+  },
+  "blockedTotal": {
+    "message": "Total Blocked",
+    "description": "Total blocked items label"
+  },
+  "blockedToday": {
+    "message": "Blocked Today",
+    "description": "Items blocked today"
+  },
+  "blockedAds": {
+    "message": "Ads",
+    "description": "Blocked ads count"
+  },
+  "blockedTrackers": {
+    "message": "Trackers",
+    "description": "Blocked trackers count"
+  },
+  "blockedPopups": {
+    "message": "Pop-ups",
+    "description": "Blocked pop-ups count"
+  },
+  "blockedMalware": {
+    "message": "Malware",
+    "description": "Blocked malware count"
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "Settings button text"
+  },
+  "whitelist": {
+    "message": "Whitelist",
+    "description": "Whitelist section"
+  },
+  "language": {
+    "message": "Language",
+    "description": "Language selector label"
+  },
+  "langUzbek": {
+    "message": "O'zbekcha",
+    "description": "Uzbek language option"
+  },
+  "langEnglish": {
+    "message": "English",
+    "description": "English language option"
+  },
+  "langRussian": {
+    "message": "Русский",
+    "description": "Russian language option"
+  },
+  "blockingLevel": {
+    "message": "Blocking Level",
+    "description": "Blocking level setting"
+  },
+  "levelAggressive": {
+    "message": "Aggressive",
+    "description": "Aggressive blocking level"
+  },
+  "levelModerate": {
+    "message": "Moderate",
+    "description": "Moderate blocking level"
+  },
+  "levelBasic": {
+    "message": "Basic",
+    "description": "Basic blocking level"
+  },
+  "addWhitelist": {
+    "message": "Add to Whitelist",
+    "description": "Add site to whitelist button"
+  },
+  "removeWhitelist": {
+    "message": "Remove from Whitelist",
+    "description": "Remove site from whitelist button"
+  },
+  "whitelistPlaceholder": {
+    "message": "Enter domain (e.g., example.com)",
+    "description": "Whitelist input placeholder"
+  },
+  "noWhitelisted": {
+    "message": "No whitelisted sites",
+    "description": "Empty whitelist message"
+  },
+  "save": {
+    "message": "Save",
+    "description": "Save button"
+  },
+  "cancel": {
+    "message": "Cancel",
+    "description": "Cancel button"
+  },
+  "reset": {
+    "message": "Reset",
+    "description": "Reset button"
+  },
+  "about": {
+    "message": "About",
+    "description": "About section"
+  },
+  "version": {
+    "message": "Version",
+    "description": "Version label"
+  },
+  "developer": {
+    "message": "Developer",
+    "description": "Developer label"
+  },
+  "reportBug": {
+    "message": "Report a Bug",
+    "description": "Report bug link"
+  },
+  "viewSource": {
+    "message": "View Source",
+    "description": "View source code link"
+  },
+  "currentPage": {
+    "message": "Current Page",
+    "description": "Current page info"
+  },
+  "threatsBlocked": {
+    "message": "threats blocked on this page",
+    "description": "Threats blocked info"
+  },
+  "protectionLevel": {
+    "message": "Maximum Protection",
+    "description": "Current protection level indicator"
+  }
+}

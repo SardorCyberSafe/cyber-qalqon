@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=380, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <div class="logo-section">
+        <img src="../icons/icon-48.png" alt="Cyber Qalqon" class="logo">
+        <div class="title-section">
+          <h1 id="popupTitle"></h1>
+          <span id="popupSubtitle" class="subtitle"></span>
+        </div>
+      </div>
+      <div class="language-selector">
+        <select id="languageSelect">
+          <option value="en">EN</option>
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+        </select>
+      </div>
+    </header>
+
+    <div class="status-section">
+      <div class="status-toggle">
+        <span id="statusText" class="status-text"></span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="statusToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div id="protectionLevel" class="protection-badge"></div>
+    </div>
+
+    <div class="stats-section">
+      <div class="stat-card total">
+        <div class="stat-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label" id="blockedTotalLabel"></span>
+          <span class="stat-value" id="totalBlocked">0</span>
+        </div>
+      </div>
+
+      <div class="stat-card today">
+        <div class="stat-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-label" id="blockedTodayLabel"></span>
+          <span class="stat-value" id="todayBlocked">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="category-stats">
+      <div class="category-item">
+        <span class="category-dot ads"></span>
+        <span class="category-label" id="blockedAdsLabel"></span>
+        <span class="category-count" id="adsBlocked">0</span>
+      </div>
+      <div class="category-item">
+        <span class="category-dot trackers"></span>
+        <span class="category-label" id="blockedTrackersLabel"></span>
+        <span class="category-count" id="trackersBlocked">0</span>
+      </div>
+      <div class="category-item">
+        <span class="category-dot popups"></span>
+        <span class="category-label" id="blockedPopupsLabel"></span>
+        <span class="category-count" id="popupsBlocked">0</span>
+      </div>
+      <div class="category-item">
+        <span class="category-dot malware"></span>
+        <span class="category-label" id="blockedMalwareLabel"></span>
+        <span class="category-count" id="malwareBlocked">0</span>
+      </div>
+    </div>
+
+    <div class="actions-section">
+      <button id="settingsBtn" class="action-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+        <span id="settingsLabel"></span>
+      </button>
+      <button id="aboutBtn" class="action-btn secondary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" y1="16" x2="12" y2="12"/>
+          <line x1="12" y1="8" x2="12.01" y2="8"/>
+        </svg>
+        <span id="aboutLabel"></span>
+      </button>
+    </div>
+
+    <footer class="footer">
+      <span class="version">v1.0.0</span>
+      <span class="copyright">Cyber Qalqon</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

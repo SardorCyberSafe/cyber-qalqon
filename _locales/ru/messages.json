@@ -1,0 +1,150 @@
+{
+  "extName": {
+    "message": "Cyber Qalqon",
+    "description": "Название расширения"
+  },
+  "extDescription": {
+    "message": "Агрессивная защита от рекламы, трекеров и вредоносных программ для Chrome и Firefox",
+    "description": "Описание расширения"
+  },
+  "popupTitle": {
+    "message": "Cyber Qalqon",
+    "description": "Заголовок всплывающего окна"
+  },
+  "popupSubtitle": {
+    "message": "Продвинутая Защита",
+    "description": "Подзаголовок всплывающего окна"
+  },
+  "statusEnabled": {
+    "message": "Защита Включена",
+    "description": "Защита включена"
+  },
+  "statusDisabled": {
+    "message": "Защита Выключена",
+    "description": "Защита выключена"
+  },
+  "blockedTotal": {
+    "message": "Всего Заблокировано",
+    "description": "Всего заблокированных элементов"
+  },
+  "blockedToday": {
+    "message": "Заблокировано Сегодня",
+    "description": "Заблокировано сегодня"
+  },
+  "blockedAds": {
+    "message": "Реклама",
+    "description": "Заблокировано рекламы"
+  },
+  "blockedTrackers": {
+    "message": "Трекеры",
+    "description": "Заблокировано трекеров"
+  },
+  "blockedPopups": {
+    "message": "Всплывающие окна",
+    "description": "Заблокировано всплывающих окон"
+  },
+  "blockedMalware": {
+    "message": "Вредоносные",
+    "description": "Заблокировано вредоносных программ"
+  },
+  "settings": {
+    "message": "Настройки",
+    "description": "Кнопка настроек"
+  },
+  "whitelist": {
+    "message": "Белый список",
+    "description": "Раздел белого списка"
+  },
+  "language": {
+    "message": "Язык",
+    "description": "Метка выбора языка"
+  },
+  "langUzbek": {
+    "message": "O'zbekcha",
+    "description": "Узбекский язык"
+  },
+  "langEnglish": {
+    "message": "English",
+    "description": "Английский язык"
+  },
+  "langRussian": {
+    "message": "Русский",
+    "description": "Русский язык"
+  },
+  "blockingLevel": {
+    "message": "Уровень Блокировки",
+    "description": "Настройка уровня блокировки"
+  },
+  "levelAggressive": {
+    "message": "Агрессивный",
+    "description": "Агрессивный уровень блокировки"
+  },
+  "levelModerate": {
+    "message": "Средний",
+    "description": "Средний уровень блокировки"
+  },
+  "levelBasic": {
+    "message": "Базовый",
+    "description": "Базовый уровень блокировки"
+  },
+  "addWhitelist": {
+    "message": "Добавить в белый список",
+    "description": "Добавить сайт в белый список"
+  },
+  "removeWhitelist": {
+    "message": "Удалить из белого списка",
+    "description": "Удалить сайт из белого списка"
+  },
+  "whitelistPlaceholder": {
+    "message": "Введите домен (например, example.com)",
+    "description": "Поле ввода белого списка"
+  },
+  "noWhitelisted": {
+    "message": "Нет сайтов в белом списке",
+    "description": "Пустой белый список"
+  },
+  "save": {
+    "message": "Сохранить",
+    "description": "Кнопка сохранения"
+  },
+  "cancel": {
+    "message": "Отмена",
+    "description": "Кнопка отмены"
+  },
+  "reset": {
+    "message": "Сбросить",
+    "description": "Кнопка сброса"
+  },
+  "about": {
+    "message": "О расширении",
+    "description": "Раздел о расширении"
+  },
+  "version": {
+    "message": "Версия",
+    "description": "Метка версии"
+  },
+  "developer": {
+    "message": "Разработчик",
+    "description": "Метка разработчика"
+  },
+  "reportBug": {
+    "message": "Сообщить об ошибке",
+    "description": "Ссылка на сообщение об ошибке"
+  },
+  "viewSource": {
+    "message": "Исходный код",
+    "description": "Ссылка на исходный код"
+  },
+  "currentPage": {
+    "message": "Текущая Страница",
+    "description": "Информация о текущей странице"
+  },
+  "threatsBlocked": {
+    "message": "угроз заблокировано на этой странице",
+    "description": "Информация о заблокированных угрозах"
+  },
+  "protectionLevel": {
+    "message": "Максимальная Защита",
+    "description": "Индикатор текущего уровня защиты"
+  }
+}

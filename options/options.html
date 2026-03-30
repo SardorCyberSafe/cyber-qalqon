@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Qalqon - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <header class="header">
+      <div class="logo-section">
+        <img src="../icons/icon-48.png" alt="Cyber Qalqon" class="logo">
+        <div class="title-section">
+          <h1>Cyber Qalqon</h1>
+          <span class="subtitle" id="settingsSubtitle"></span>
+        </div>
+      </div>
+      <div class="language-selector">
+        <select id="languageSelect">
+          <option value="en">English</option>
+          <option value="uz">O'zbekcha</option>
+          <option value="ru">Русский</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="settings-section">
+        <h2 class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          <span id="protectionTitle"></span>
+        </h2>
+        <div class="setting-card">
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label" id="enableProtectionLabel"></span>
+              <span class="setting-desc" id="enableProtectionDesc"></span>
+            </div>
+            <label class="toggle-switch">
+              <input type="checkbox" id="enableProtection" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="setting-row">
+            <div class="setting-info">
+              <span class="setting-label" id="blockingLevelLabel"></span>
+              <span class="setting-desc" id="blockingLevelDesc"></span>
+            </div>
+            <select id="blockingLevel" class="setting-select">
+              <option value="aggressive" id="levelAggressiveOption"></option>
+              <option value="moderate" id="levelModerateOption"></option>
+              <option value="basic" id="levelBasicOption"></option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span id="whitelistTitle"></span>
+        </h2>
+        <div class="setting-card">
+          <div class="whitelist-input-group">
+            <input type="text" id="whitelistInput" class="whitelist-input" placeholder="">
+            <button id="addWhitelistBtn" class="btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/>
+                <line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+              <span id="addBtnText"></span>
+            </button>
+          </div>
+          <div id="whitelistContainer" class="whitelist-container">
+            <div class="empty-whitelist" id="emptyWhitelist"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"/>
+            <line x1="12" y1="20" x2="12" y2="4"/>
+            <line x1="6" y1="20" x2="6" y2="14"/>
+          </svg>
+          <span id="statsTitle"></span>
+        </h2>
+        <div class="setting-card">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <span class="stat-value" id="statTotal">0</span>
+              <span class="stat-label" id="statTotalLabel"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statAds">0</span>
+              <span class="stat-label" id="statAdsLabel"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statTrackers">0</span>
+              <span class="stat-label" id="statTrackersLabel"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statPopups">0</span>
+              <span class="stat-label" id="statPopupsLabel"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statMalware">0</span>
+              <span class="stat-label" id="statMalwareLabel"></span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statToday">0</span>
+              <span class="stat-label" id="statTodayLabel"></span>
+            </div>
+          </div>
+          <button id="resetStatsBtn" class="btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="1 4 1 10 7 10"/>
+              <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+            </svg>
+            <span id="resetBtnText"></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h2 class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span id="aboutTitle"></span>
+        </h2>
+        <div class="setting-card about-card">
+          <div class="about-row">
+            <span class="about-label" id="versionLabel"></span>
+            <span class="about-value">1.0.0</span>
+          </div>
+          <div class="about-row">
+            <span class="about-label" id="developerLabel"></span>
+            <span class="about-value">Cyber Qalqon Team</span>
+          </div>
+          <div class="about-links">
+            <a href="https://github.com/yourusername/cyber-qalqon" target="_blank" class="about-link" id="viewSourceLink"></a>
+            <a href="https://github.com/yourusername/cyber-qalqon/issues" target="_blank" class="about-link" id="reportBugLink"></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Cyber Qalqon &copy; 2026</span>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

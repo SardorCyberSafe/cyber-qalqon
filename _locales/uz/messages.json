@@ -1,0 +1,150 @@
+{
+  "extName": {
+    "message": "Cyber Qalqon",
+    "description": "Kengaytma nomi"
+  },
+  "extDescription": {
+    "message": "Chrome va Firefox uchun reklama, treker va zararli dasturlarga qarshi himoya",
+    "description": "Kengaytma tavsifi"
+  },
+  "popupTitle": {
+    "message": "Cyber Qalqon",
+    "description": "Popup sarlavhasi"
+  },
+  "popupSubtitle": {
+    "message": "Kuchli Himoya",
+    "description": "Popup ost sarlavhasi"
+  },
+  "statusEnabled": {
+    "message": "Himoya Yoqilgan",
+    "description": "Himoya yoqilgan holat"
+  },
+  "statusDisabled": {
+    "message": "Himoya O'chirilgan",
+    "description": "Himoya o'chirilgan holat"
+  },
+  "blockedTotal": {
+    "message": "Jami Bloklangan",
+    "description": "Jami bloklangan elementlar"
+  },
+  "blockedToday": {
+    "message": "Bugun Bloklangan",
+    "description": "Bugun bloklangan elementlar"
+  },
+  "blockedAds": {
+    "message": "Reklamalar",
+    "description": "Bloklangan reklamalar soni"
+  },
+  "blockedTrackers": {
+    "message": "Treykerlar",
+    "description": "Bloklangan treykerlar soni"
+  },
+  "blockedPopups": {
+    "message": "Popup oynalar",
+    "description": "Bloklangan popup oynalar soni"
+  },
+  "blockedMalware": {
+    "message": "Zararli dasturlar",
+    "description": "Bloklangan zararli dasturlar soni"
+  },
+  "settings": {
+    "message": "Sozlamalar",
+    "description": "Sozlamalar tugmasi"
+  },
+  "whitelist": {
+    "message": "Oq ro'yxat",
+    "description": "Oq ro'yxat bo'limi"
+  },
+  "language": {
+    "message": "Til",
+    "description": "Til tanlash yorlig'i"
+  },
+  "langUzbek": {
+    "message": "O'zbekcha",
+    "description": "O'zbek tili tanlovi"
+  },
+  "langEnglish": {
+    "message": "English",
+    "description": "Ingliz tili tanlovi"
+  },
+  "langRussian": {
+    "message": "Русский",
+    "description": "Rus tili tanlovi"
+  },
+  "blockingLevel": {
+    "message": "Blok Darajasi",
+    "description": "Blok darajasi sozlamasi"
+  },
+  "levelAggressive": {
+    "message": "Kuchli",
+    "description": "Kuchli bloklash darajasi"
+  },
+  "levelModerate": {
+    "message": "O'rta",
+    "description": "O'rta bloklash darajasi"
+  },
+  "levelBasic": {
+    "message": "Oddiy",
+    "description": "Oddiy bloklash darajasi"
+  },
+  "addWhitelist": {
+    "message": "Oq ro'yxatga qo'shish",
+    "description": "Saytni oq ro'yxatga qo'shish tugmasi"
+  },
+  "removeWhitelist": {
+    "message": "Oq ro'yxatdan o'chirish",
+    "description": "Saytni oq ro'yxatdan o'chirish tugmasi"
+  },
+  "whitelistPlaceholder": {
+    "message": "Domen kiriting (masalan, example.com)",
+    "description": "Oq ro'yxat kiritish maydoni"
+  },
+  "noWhitelisted": {
+    "message": "Oq ro'yxatda saytlar yo'q",
+    "description": "Bo'sh oq ro'yxat xabari"
+  },
+  "save": {
+    "message": "Saqlash",
+    "description": "Saqlash tugmasi"
+  },
+  "cancel": {
+    "message": "Bekor qilish",
+    "description": "Bekor qilish tugmasi"
+  },
+  "reset": {
+    "message": "Qayta o'rnatish",
+    "description": "Qayta o'rnatish tugmasi"
+  },
+  "about": {
+    "message": "Haqida",
+    "description": "Haqida bo'limi"
+  },
+  "version": {
+    "message": "Versiya",
+    "description": "Versiya yorlig'i"
+  },
+  "developer": {
+    "message": "Dasturchi",
+    "description": "Dasturchi yorlig'i"
+  },
+  "reportBug": {
+    "message": "Xato haqida xabar berish",
+    "description": "Xato haqida xabar berish havolasi"
+  },
+  "viewSource": {
+    "message": "Manba kodini ko'rish",
+    "description": "Manba kodini ko'rish havolasi"
+  },
+  "currentPage": {
+    "message": "Joriy Sahifa",
+    "description": "Joriy sahifa ma'lumoti"
+  },
+  "threatsBlocked": {
+    "message": "ta tahdid ushbu sahifada bloklandi",
+    "description": "Bloklangan tahdidlar ma'lumoti"
+  },
+  "protectionLevel": {
+    "message": "Maksimal Himoya",
+    "description": "Joriy himoya darajasi ko'rsatkichi"
+  }
+}
