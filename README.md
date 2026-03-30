@@ -161,7 +161,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Cyber Qalqon Team**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@Fix_team](https://github.com/SardorCyberSafe)
 
 ## Acknowledgments
 
